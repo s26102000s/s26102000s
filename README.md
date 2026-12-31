@@ -72,7 +72,17 @@ Here are some ideas to get you started:
 
 ---
 
-### 🚀 Notable Projects:
+### 📦 Featured Open Source Projects:
+
+| Project | Description | Links |
+|---|---|---|
+| **Portfolio** | Personal portfolio site with a command palette, project showcase and resume. | [Live](https://portfolio-theta-beige-xwd6yh3tun.vercel.app/) · [Source](https://github.com/s26102000s/portfolio) |
+| **FinTrack** | Interactive fintech frontend (React + Vite) with a 3D card hero, animated charts, drag-and-drop approvals and a mock backend. | [Live demo](https://fintrack-six-sand.vercel.app/) · [Source](https://github.com/s26102000s/fintrack) |
+| **payments-kit** | Pluggable payment gateway packages for Node: a small core, adapters for Stripe, Razorpay and a mock gateway, a SQL store, a server handler and a browser SDK. | [Live demo](https://payments-kit-demo.onrender.com) · [Source](https://github.com/s26102000s/payments-kit) |
+
+---
+
+### 🚀 Professional Work:
 
 - **Investment & Wealth Management Platforms**: Developed user-centric platforms leveraging React, Redux Toolkit, and Material-UI.
 - **E-Commerce Solutions**: Built scalable platforms for healthcare and food industries with real-time data visualization.
